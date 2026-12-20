@@ -5,20 +5,20 @@
 class RosLocal < Formula
   desc "Helper CLI for the ROS Claude Code plugin (sign-in, skills sync, hooks)"
   homepage "https://github.com/hvoguetech/ros-claude-plugin"
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hvoguetech/ros-claude-plugin/releases/download/v0.6.0/ros-local_0.6.0_darwin_amd64.tar.gz"
-      sha256 "eda7fb2d9344592f28d396c8a46552484cc4f446b3649b0db40bbbf3daf10fba"
+      url "https://github.com/hvoguetech/ros-claude-plugin/releases/download/v0.7.0/ros-local_0.7.0_darwin_amd64.tar.gz"
+      sha256 "b2fe21159cfcc4b00c3de0cf208a061e5967bbd2395180ce810e2850b9d8de5f"
 
       define_method(:install) do
         bin.install "ros-local"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hvoguetech/ros-claude-plugin/releases/download/v0.6.0/ros-local_0.6.0_darwin_arm64.tar.gz"
-      sha256 "d685bf36b294d7f767837600bf94b798505b478a0aa36a8605c59a9790ee4e18"
+      url "https://github.com/hvoguetech/ros-claude-plugin/releases/download/v0.7.0/ros-local_0.7.0_darwin_arm64.tar.gz"
+      sha256 "6c21cac7a6e04cb15156c54ef0e45935ac1a53c72d3d125d8ce3982502e3f5cb"
 
       define_method(:install) do
         bin.install "ros-local"
@@ -28,15 +28,15 @@ class RosLocal < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hvoguetech/ros-claude-plugin/releases/download/v0.6.0/ros-local_0.6.0_linux_amd64.tar.gz"
-      sha256 "0b50c0d509d19858a453496e9cd1fe272df1caec824bd41c50a90e8867040838"
+      url "https://github.com/hvoguetech/ros-claude-plugin/releases/download/v0.7.0/ros-local_0.7.0_linux_amd64.tar.gz"
+      sha256 "f3761de3f7955963607cff730e4cdfba2e63c1b37b155a4858dbfa5b66ec0ae8"
       define_method(:install) do
         bin.install "ros-local"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hvoguetech/ros-claude-plugin/releases/download/v0.6.0/ros-local_0.6.0_linux_arm64.tar.gz"
-      sha256 "332ca49a64fdf7623a15050f977d89fadda45dd5dcb7ae51e082b36acff31355"
+      url "https://github.com/hvoguetech/ros-claude-plugin/releases/download/v0.7.0/ros-local_0.7.0_linux_arm64.tar.gz"
+      sha256 "fde8aa37f8cb41ba3158a3a4d7c9d4accd405339a6e2d1d8b712c160f307448d"
       define_method(:install) do
         bin.install "ros-local"
       end
